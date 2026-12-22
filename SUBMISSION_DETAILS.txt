@@ -1,0 +1,14 @@
+STUDENT ATTENDANCE & PERFORMANCE PREDICTOR
+
+Student Name: Taksh Maheshbhai Barot
+Institute / College: SOCCA
+Internship: Bharat Cares – CSRBOX / IBM
+Mentor: Not provided
+Project: Student Attendance & Performance Predictor
+
+Before submission:
+- Add internship batch/dates if the portal asks for them.
+- Add mentor name if assigned.
+- Confirm the portal's accepted file format and required evidence.
+- Replace the synthetic sample dataset only if an official/authorized dataset is required.
+- Run the app and capture genuine screenshots for the final report if requested.
